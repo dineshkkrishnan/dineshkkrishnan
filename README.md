@@ -54,8 +54,8 @@ All labs use synthetic data only. None contains employer, patient or live-integr
 ## Selected publications
 
 - *SLO-Driven Self-Healing Systems for Healthcare IT: Control Loops, Error Budgets, and Observability-Guided Reliability.* Journal of Information Systems Engineering and Management, 2026. [Read](https://jisem-journal.com/index.php/journal/article/view/15256/7385) — the SLO Control-Loop Simulator is the runnable companion to this paper.
-- *AI-Enabled Information Governance for Healthcare Productivity Systems: Addressing Limitations of [FULL TITLE — paste from current README].* Computer Fraud and Security, 2026. [Read](https://computerfraudsecurity.com/index.php/journal/article/view/1099/792) — the Context-Aware Governance Lab is a rule-based baseline inspired by this work.
-- *Patient-Controlled, Consent-Based Health Record Exchange: Structural Preconditions and [FULL TITLE — paste from current README].* Journal of International Crisis and Risk Communication Research, 2026. [Read](https://jicrcr.com/index.php/jicrcr/article/view/3801/3194)
+- *AI-Enabled Information Governance for Healthcare Productivity Systems: Addressing Limitations of Traditional Data Loss Prevention.* Computer Fraud and Security, 2026. [Read](https://computerfraudsecurity.com/index.php/journal/article/view/1099/792) — the Context-Aware Governance Lab is a rule-based baseline inspired by this work.
+- *Patient-Controlled, Consent-Based Health Record Exchange: Structural Preconditions And Overlay Architecture For Population-Scale Implementation* Journal of International Crisis and Risk Communication Research, 2026. [Read](https://jicrcr.com/index.php/jicrcr/article/view/3801/3194)
 
 ## Portfolio direction
 
